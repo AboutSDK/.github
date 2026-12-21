@@ -19,3 +19,11 @@
 ## 相关方向
 
 [游戏服务端与网络](https://github.com/AboutServer) · [Java 学习与组件](https://github.com/AboutJavaPersonal)
+
+## 相关项目
+
+[AboutToy/Apktool](https://github.com/AboutToy/Apktool)
+
+## 相关专题
+
+[游戏开发实验与跨领域示例](https://github.com/Game-Challenge) · [桌面软件与实用工具](https://github.com/AboutToy)
