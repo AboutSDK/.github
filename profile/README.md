@@ -10,7 +10,7 @@
 
 ## 移动应用
 
-[flutter](https://github.com/AboutSDK/flutter) · [YYKit](https://github.com/AboutSDK/YYKit) · [PhotoView](https://github.com/AboutSDK/PhotoView) · [MobileIMSDK](https://github.com/AboutSDK/MobileIMSDK)
+[flutter](https://github.com/AboutSDK/flutter) · [YYKit](https://github.com/AboutSDK/YYKit) · [PhotoView](https://github.com/AboutSDK/PhotoView) · [AboutNetworking/MobileIMSDK](https://github.com/AboutNetworking/MobileIMSDK)
 
 ## 协议与支付
 
@@ -27,3 +27,7 @@
 ## 相关专题
 
 [游戏开发实验与跨领域示例](https://github.com/Game-Challenge) · [桌面软件与实用工具](https://github.com/AboutToy)
+
+## 网络通信专题
+
+[通用网络协议与通信框架](https://github.com/AboutNetworking)
