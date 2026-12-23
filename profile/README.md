@@ -24,6 +24,10 @@
 
 [AboutToy/Apktool](https://github.com/AboutToy/Apktool)
 
+## 性能监测
+
+- [Collie](https://github.com/AboutSDK/Collie) · Android 性能监测
+
 ## 相关专题
 
 [游戏开发实验室](https://github.com/Game-Challenge) · [桌面与实用工具](https://github.com/AboutToy)
