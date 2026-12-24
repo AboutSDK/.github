@@ -18,7 +18,7 @@
 
 ## 相关方向
 
-[服务端框架与后端组件](https://github.com/AboutServer) · [Java 学习与组件](https://github.com/AboutJavaPersonal)
+[服务端框架与后端组件](https://github.com/AboutServer) · [Java 学习与组件](https://github.com/AboutJavaDev)
 
 ## 相关项目
 
